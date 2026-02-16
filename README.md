@@ -13,7 +13,14 @@ Founder of [DNOMIA](https://we.dnomia.com), where I help companies with marketin
 - [DNOMIA](https://we.dnomia.com) - Marketing automation, data analytics, and visualization
 - [Leetty](https://leetty.com) - Side project
 - [Validough](https://validough.com) - Side project
-- Various minimal tools and AI/LLM experiments
+
+### Open Source
+
+- [django-pulse](https://github.com/ceaksan/django-pulse) - Lightweight macOS menu bar monitoring for Django projects
+- [turkish-diacritics](https://github.com/ceaksan/turkish-diacritics) - Claude Code plugin for validating Turkish diacritics
+- [claude-plugins](https://github.com/ceaksan/claude-plugins) - Collection of Claude Code plugins
+- [dynamic-conversion-label-fetcher](https://github.com/ceaksan/dynamic-conversion-label-fetcher) - GTM template for dynamic conversion label fetching
+- [ad-query-cookie-gtm-template](https://github.com/ceaksan/ad-query-cookie-gtm-template) - GTM template for extracting ad query params and cookie values
 
 ## Links
 
